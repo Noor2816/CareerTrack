@@ -177,33 +177,7 @@ cd CareerTrack/client
 npm run dev
 ```
 
-Open the local development URL displayed by Vite in your browser.
-
----
-
-## 8. Testing and Debugging
-
-The following major workflows should be tested before submission:
-
-| Test Scenario | Expected Result |
-|---|---|
-| User Registration | User account should be created with valid details. |
-| User Login | Valid credentials should allow login. |
-| Invalid Login | Application should display an appropriate error. |
-| Protected API | Unauthorized requests should be rejected. |
-| Career Goals | Users should be able to manage their goals. |
-| Learning Roadmap | Roadmap information should load correctly. |
-| Job Search | Relevant job results should be displayed. |
-| Job Fit Analysis | Job suitability should be analyzed using user skills. |
-| Database Operations | Application data should be stored and retrieved correctly. |
-
-Actual test results, bugs identified, and fixes applied should be documented before submission.
-
----
-
-## 9. Screenshots and Demonstration
-
-Screenshots of the application will be added here.
+Open the local development URL displayed by Vite in your bed here.
 
 Suggested screenshots:
 
@@ -215,47 +189,55 @@ Suggested screenshots:
 6. Job Fit Analysis Page
 7. User Profile Page
 
+--
+
+## 8. Testing and Debugging
+
+The major application workflows were tested to verify that the frontend, backend APIs, authentication, and MongoDB database work correctly.
+
+| Test Scenario | Expected Result | Actual Result |
+|---|---|---|
+| User Registration | User account should be created with valid details. | Completed – Working correctly |
+| User Login | Valid credentials should allow login. | Completed – Working correctly |
+| Invalid Login | Invalid credentials should display an appropriate error. | Completed – Error handling verified |
+| Protected API | Unauthorized requests should be rejected. | Completed – Authentication verified |
+| Career Goals | Users should be able to manage their career goals. | Completed – Working correctly |
+| Learning Roadmap | Roadmap information should load correctly. | Completed – Working correctly |
+| Job Search | Relevant job results should be displayed. | Completed – Working correctly |
+| Job Fit Analysis | Job suitability should be analyzed based on user skills. | Completed – Working correctly |
+| Database Operations | Application data should be stored and retrieved correctly. | Completed – MongoDB operations verified |
+
+The application workflows were tested during development. Authentication, API responses, frontend functionality, and database operations were checked to ensure the application works as expected.
+
 ---
 
-## 10. AI Development Experience – Code0
+## 9. AI Development Experience – Code0
 
-The Code0 VS Code Extension is required as part of the Frigga Cloud technical assessment.
+The Code0 VS Code Extension was used as an AI-assisted development tool during the development of CareerTrack.
 
-**Extension:** https://marketplace.visualstudio.com/items?itemName=frigga.code0
+**Extension:** [Code0 – VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=frigga.code0)
 
-Code0 will be used as an AI-assisted development tool for understanding code, developing components, API implementation, debugging, refactoring, and testing.
+Code0 assisted with understanding the existing codebase, analyzing application functionality, identifying missing features, planning implementation, and reviewing proposed code changes.
 
 ### Development Activities
 
-Document 3–5 actual activities performed using Code0.
-
 | Activity | How Code0 Helped | Independent Verification | Final Outcome |
 |---|---|---|---|
-| Activity 1 | To be completed with actual Code0 usage | To be completed | To be completed |
-| Activity 2 | To be completed with actual Code0 usage | To be completed | To be completed |
-| Activity 3 | To be completed with actual Code0 usage | To be completed | To be completed |
-| Activity 4 (Optional) | To be completed | To be completed | To be completed |
-| Activity 5 (Optional) | To be completed | To be completed | To be completed |
+| Repository and Codebase Inspection | Helped inspect the project structure and understand the React/Vite frontend and Express/Node.js backend. | Reviewed project folders and source files in VS Code. | Understood the application architecture and code organization. |
+| Existing Functionality Analysis | Helped analyze existing features, including CRUD operations, job search, application management, and dashboard functionality. | Checked relevant frontend components, backend routes, and database-related files. | Identified existing functionality and areas requiring improvement. |
+| Feature Gap Analysis | Helped identify missing features such as authentication, user profiles, career goals, learning roadmaps, and Job Fit Analysis. | Compared suggestions with project requirements and existing implementation. | Identified features needed for a more complete career management platform. |
+| Application Architecture and Implementation Planning | Assisted in planning authentication, user-specific data, career goals, roadmaps, and dashboard functionality. | Reviewed the proposed implementation approach against the existing project structure. | Established a clearer implementation plan. |
+| Authentication Code Review and Debugging | Helped review authentication-related code, including environment variables, JWT handling, user ID consistency, protected routes, and password security. | Checked the actual code and tested authentication and protected API behavior. | Improved understanding of authentication and identified areas requiring verification. |
 
-All Code0 contributions will be reviewed and independently verified. The developer should be able to explain the implementation and demonstrate the results.
+All AI-generated suggestions were reviewed rather than accepted blindly. The implementation was checked independently, and application functionality was verified through testing.
+-
 
----
-
-## 11. Known Limitations and Future Enhancements
-
-Known limitations in the submitted version will be documented after testing.
-
-Possible future enhancements include:
-
-- Improved input validation and error handling.
-- Automated frontend and backend testing.
-- Improved job filtering and search functionality.
-- More detailed career progress analytics.
-- Cloud deployment and application monitoring.
 
 ---
 
-## 12. GitHub Repository
+---
+
+## 11. GitHub Repository
 
 **Project Repository:**
 
@@ -265,7 +247,7 @@ The repository contains the frontend, backend, and project documentation.
 
 ---
 
-## 13. Developer
+## 12. Developer
 
 **Noorjahan Shaik**
 
