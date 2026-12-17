@@ -1,0 +1,223 @@
+.roadmap-page {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 0 24px 50px;
+  color: #202943;
+}
+
+.roadmap-back {
+  color: #6254c7;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.roadmap-heading {
+  margin: 30px 0 25px;
+}
+
+.roadmap-eyebrow {
+  color: #7062c9;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 1.3px;
+}
+
+.roadmap-heading h1 {
+  margin: 8px 0;
+  font-size: 32px;
+}
+
+.roadmap-heading > p:last-child {
+  color: #68738a;
+}
+
+.roadmap-progress-card,
+.roadmap-add-card,
+.roadmap-task-card,
+.roadmap-empty {
+  background: #fff;
+  border: 1px solid #e7e9f1;
+  border-radius: 13px;
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 18px rgba(30, 40, 75, 0.04);
+}
+
+.roadmap-progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.roadmap-progress-info h2,
+.roadmap-add-card h2 {
+  margin: 0 0 7px;
+  font-size: 19px;
+}
+
+.roadmap-progress-info p {
+  color: #68738a;
+  margin: 0;
+}
+
+.roadmap-progress-info strong {
+  font-size: 27px;
+  color: #6254c7;
+}
+
+.roadmap-progress-track {
+  height: 10px;
+  background: #eeedf6;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.roadmap-progress-track div {
+  height: 100%;
+  background: #6b5bd0;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.roadmap-add-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.roadmap-add-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #d9dce8;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.roadmap-add-form button,
+.roadmap-complete-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  background: #6254c7;
+  color: white;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.roadmap-add-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.roadmap-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0 15px;
+}
+
+.roadmap-section-heading h2 {
+  font-size: 21px;
+}
+
+.roadmap-section-heading span {
+  color: #68738a;
+  font-size: 13px;
+}
+
+.roadmap-task-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.roadmap-task-details h3 {
+  margin: 0 0 7px;
+}
+
+.roadmap-task-details p {
+  color: #68738a;
+  font-size: 13px;
+}
+
+.roadmap-status {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.roadmap-status.pending {
+  background: #fff4dc;
+  color: #936000;
+}
+
+.roadmap-status.completed {
+  background: #e2f6eb;
+  color: #23784b;
+}
+
+.roadmap-task-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.roadmap-dismiss-btn {
+  border: 1px solid #dedfea;
+  background: white;
+  color: #68738a;
+  border-radius: 8px;
+  padding: 10px 13px;
+  cursor: pointer;
+}
+
+.roadmap-empty {
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.roadmap-empty p,
+.roadmap-error {
+  color: #68738a;
+}
+
+.roadmap-empty a {
+  color: #6254c7;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.roadmap-error {
+  color: #c03939;
+}
+
+.roadmap-message {
+  color: #23784b;
+}
+
+@media (max-width: 650px) {
+  .roadmap-page {
+    padding: 0 15px 35px;
+  }
+
+  .roadmap-heading h1 {
+    font-size: 26px;
+  }
+
+  .roadmap-add-form,
+  .roadmap-task-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .roadmap-task-actions button {
+    flex: 1;
+  }
+}

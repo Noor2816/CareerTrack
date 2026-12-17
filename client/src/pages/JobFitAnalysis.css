@@ -1,0 +1,164 @@
+.job-fit-page {
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 24px;
+  color: #202b43;
+}
+
+.job-fit-back {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #5b50bd;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.job-fit-heading {
+  margin-bottom: 25px;
+}
+
+.job-fit-heading h1 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.job-fit-heading > p:last-child {
+  color: #68738a;
+}
+
+.job-fit-eyebrow {
+  color: #6658c8;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.job-fit-card {
+  background: #fff;
+  border: 1px solid #e6e9f1;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 20px rgba(30, 40, 75, 0.04);
+}
+
+.job-fit-card h2 {
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.job-fit-score-card h2 {
+  color: #5d50c2;
+  font-size: 42px;
+  margin: 8px 0;
+}
+
+.job-fit-progress {
+  height: 12px;
+  margin-top: 20px;
+  background: #eceaf8;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.job-fit-progress div {
+  height: 100%;
+  background: #6759c9;
+  border-radius: inherit;
+  transition: width 0.3s ease;
+}
+
+.job-fit-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.job-fit-skill-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0;
+}
+
+.job-fit-skill-list li {
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  font-weight: 550;
+}
+
+.job-fit-skill-list.matched li {
+  color: #18764d;
+  background: #eaf7f0;
+}
+
+.job-fit-skill-list.missing li {
+  color: #9b6420;
+  background: #fff5e6;
+}
+
+.job-fit-card > a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #5b50bd;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.job-fit-status,
+.job-fit-error {
+  padding: 14px;
+  border-radius: 8px;
+  background: #f3f4f8;
+}
+
+.job-fit-error {
+  color: #a52d38;
+  background: #fff0f0;
+}
+
+@media (max-width: 700px) {
+  .job-fit-page {
+    margin: 15px auto;
+    padding: 15px;
+  }
+
+  .job-fit-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .job-fit-heading h1 {
+    font-size: 24px;
+  }
+}
+
+.roadmap-missing-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.add-roadmap-btn {
+  padding: 8px 12px;
+  border: 1px solid #6658c8;
+  border-radius: 7px;
+  background: #f1efff;
+  color: #5749b8;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.add-roadmap-btn:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.roadmap-success-message {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #e6f7ed;
+  color: #23784b;
+  margin-bottom: 15px;
+}
