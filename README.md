@@ -289,3 +289,55 @@ MERN Stack Project – CareerTrack
 
 ### 6. Job Fit Analysis
 ![Job Fit Analysis](screenshots/job-fit.png)
+## AI Development Experience – Code0
+
+During the development of CareerTrack, I used **Code0**, an AI-powered VS Code extension, to understand the existing codebase, analyze application functionality, identify missing features, plan the application architecture, and review implementation suggestions.
+
+Code0 helped me improve my understanding of the project structure and explore possible solutions to development challenges. I treated its suggestions as guidance rather than accepting them automatically. I reviewed the recommendations, checked the relevant code, and verified application behavior during development.
+
+### Specific Tasks Performed Using Code0
+
+**1. Repository and Codebase Inspection**
+
+- Used Code0 to inspect the existing CareerTrack repository and understand its folder structure.
+- Reviewed the React/Vite frontend and Express/Node.js backend organization.
+- Identified relevant files and existing application components.
+
+**How it helped:** It provided a clearer understanding of the existing codebase and helped identify where different features were organized.
+
+**2. Existing Application Functionality Analysis**
+
+- Used Code0 to analyze existing functionality, including application CRUD operations, dashboard analytics, job search and filtering, and job application tracking.
+- Reviewed the REST API and MongoDB/Mongoose integration.
+
+**How it helped:** It helped me understand the existing functionality and identify areas that required further development or improvement.
+
+**3. Feature Gap Analysis**
+
+- Asked Code0 to identify missing features based on the intended CareerTrack requirements.
+- Reviewed suggestions related to user authentication, user profiles, career goals, Job Fit Analysis, skill-gap detection, and personalized learning roadmaps.
+
+**How it helped:** It helped organize the remaining development work and prioritize important application features.
+
+**4. Application Architecture and Implementation Planning**
+
+- Used Code0 to discuss a phased implementation plan for JWT authentication, user-specific application management, profile management, career goals, Job Fit Analysis, and learning roadmaps.
+- Reviewed how these features could fit into the existing frontend and backend architecture.
+
+**How it helped:** It provided a structured development approach and helped me understand how different modules could work together.
+
+**5. Reviewing and Debugging Authentication Suggestions**
+
+- Used Code0 to review proposed authentication-related implementation changes.
+- Examined potential issues involving environment variables, JWT imports, user ID consistency, authentication context, protected routes, and password-data exposure.
+- Reviewed the suggestions before accepting or applying changes.
+
+**How it helped:** It encouraged critical review of AI-generated code and helped identify issues that needed correction or further verification.
+
+### Independent Verification and Learning
+
+I did not blindly rely on AI-generated suggestions. I reviewed the proposed changes, checked the relevant project files, and tested the application's major workflows during development.
+
+Using Code0 helped me understand an existing codebase, analyze requirements, plan features, and critically evaluate AI-generated development suggestions. I remained responsible for the implementation decisions, debugging, and verification of the application.
+
+Code0 was used as a development assistant, while the final application decisions and testing were performed through my own review and development work.
